@@ -1,0 +1,268 @@
+{
+  "tests": 38,
+  "name": "AllTests",
+  "testsuites": [
+    {
+      "name": "BoardTests",
+      "tests": 5,
+      "testsuite": [
+        {
+          "name": "DefaultBoardEmpty",
+          "file": "D:\\Facultate\\Anu3\\IS\\ReadyToFly_IS_F\\ReadyToFly_IS\\UnitTests\\BoardTests.cpp",
+          "line": 9
+        },
+        {
+          "name": "PlaceShipAndCellState",
+          "file": "D:\\Facultate\\Anu3\\IS\\ReadyToFly_IS_F\\ReadyToFly_IS\\UnitTests\\BoardTests.cpp",
+          "line": 17
+        },
+        {
+          "name": "PreventOverlap",
+          "file": "D:\\Facultate\\Anu3\\IS\\ReadyToFly_IS_F\\ReadyToFly_IS\\UnitTests\\BoardTests.cpp",
+          "line": 33
+        },
+        {
+          "name": "ReceiveShotHitAndMiss",
+          "file": "D:\\Facultate\\Anu3\\IS\\ReadyToFly_IS_F\\ReadyToFly_IS\\UnitTests\\BoardTests.cpp",
+          "line": 43
+        },
+        {
+          "name": "AllShipsSunk",
+          "file": "D:\\Facultate\\Anu3\\IS\\ReadyToFly_IS_F\\ReadyToFly_IS\\UnitTests\\BoardTests.cpp",
+          "line": 65
+        }
+      ]
+    },
+    {
+      "name": "BoardInvalidTests",
+      "tests": 2,
+      "testsuite": [
+        {
+          "name": "PlaceShipNegativeStartFails",
+          "file": "D:\\Facultate\\Anu3\\IS\\ReadyToFly_IS_F\\ReadyToFly_IS\\UnitTests\\BoardTests.cpp",
+          "line": 79
+        },
+        {
+          "name": "PlaceShipOverflowFails",
+          "file": "D:\\Facultate\\Anu3\\IS\\ReadyToFly_IS_F\\ReadyToFly_IS\\UnitTests\\BoardTests.cpp",
+          "line": 87
+        }
+      ]
+    },
+    {
+      "name": "BoardShotTests",
+      "tests": 2,
+      "testsuite": [
+        {
+          "name": "ReceiveShotInvalidPositionsReturnFalse",
+          "file": "D:\\Facultate\\Anu3\\IS\\ReadyToFly_IS_F\\ReadyToFly_IS\\UnitTests\\BoardTests.cpp",
+          "line": 97
+        },
+        {
+          "name": "RepeatedShotDoesNotChangeState",
+          "file": "D:\\Facultate\\Anu3\\IS\\ReadyToFly_IS_F\\ReadyToFly_IS\\UnitTests\\BoardTests.cpp",
+          "line": 104
+        }
+      ]
+    },
+    {
+      "name": "CellTests",
+      "tests": 1,
+      "testsuite": [
+        {
+          "name": "CellStoresPositionAndState",
+          "file": "D:\\Facultate\\Anu3\\IS\\ReadyToFly_IS_F\\ReadyToFly_IS\\UnitTests\\CellTests.cpp",
+          "line": 6
+        }
+      ]
+    },
+    {
+      "name": "CellStateTests",
+      "tests": 1,
+      "testsuite": [
+        {
+          "name": "EnumValuesPresent",
+          "file": "D:\\Facultate\\Anu3\\IS\\ReadyToFly_IS_F\\ReadyToFly_IS\\UnitTests\\CellTests.cpp",
+          "line": 15
+        }
+      ]
+    },
+    {
+      "name": "GameTest",
+      "tests": 14,
+      "testsuite": [
+        {
+          "name": "CreateAndStartGame",
+          "file": "D:\\Facultate\\Anu3\\IS\\ReadyToFly_IS_F\\ReadyToFly_IS\\UnitTests\\GameTests.cpp",
+          "line": 106
+        },
+        {
+          "name": "ListenerNotifiedDuringShipPlacement",
+          "file": "D:\\Facultate\\Anu3\\IS\\ReadyToFly_IS_F\\ReadyToFly_IS\\UnitTests\\GameTests.cpp",
+          "line": 117
+        },
+        {
+          "name": "MultipleListenersNotifiedOnShipPlaced",
+          "file": "D:\\Facultate\\Anu3\\IS\\ReadyToFly_IS_F\\ReadyToFly_IS\\UnitTests\\GameTests.cpp",
+          "line": 123
+        },
+        {
+          "name": "ListenerNotNotifiedAfterRemoved",
+          "file": "D:\\Facultate\\Anu3\\IS\\ReadyToFly_IS_F\\ReadyToFly_IS\\UnitTests\\GameTests.cpp",
+          "line": 133
+        },
+        {
+          "name": "HandleExpiredListeners",
+          "file": "D:\\Facultate\\Anu3\\IS\\ReadyToFly_IS_F\\ReadyToFly_IS\\UnitTests\\GameTests.cpp",
+          "line": 141
+        },
+        {
+          "name": "PlacingShipsStateAfterOneShip",
+          "file": "D:\\Facultate\\Anu3\\IS\\ReadyToFly_IS_F\\ReadyToFly_IS\\UnitTests\\GameTests.cpp",
+          "line": 151
+        },
+        {
+          "name": "StateInProgressAfterAllShips",
+          "file": "D:\\Facultate\\Anu3\\IS\\ReadyToFly_IS_F\\ReadyToFly_IS\\UnitTests\\GameTests.cpp",
+          "line": 156
+        },
+        {
+          "name": "ShootUpdatesCellAndNotifies",
+          "file": "D:\\Facultate\\Anu3\\IS\\ReadyToFly_IS_F\\ReadyToFly_IS\\UnitTests\\GameTests.cpp",
+          "line": 163
+        },
+        {
+          "name": "ShootHitsShipUpdatesCellState",
+          "file": "D:\\Facultate\\Anu3\\IS\\ReadyToFly_IS_F\\ReadyToFly_IS\\UnitTests\\GameTests.cpp",
+          "line": 172
+        },
+        {
+          "name": "ShootMissUpdatesCellState",
+          "file": "D:\\Facultate\\Anu3\\IS\\ReadyToFly_IS_F\\ReadyToFly_IS\\UnitTests\\GameTests.cpp",
+          "line": 187
+        },
+        {
+          "name": "RepeatedShotDoesNotChangeCellState",
+          "file": "D:\\Facultate\\Anu3\\IS\\ReadyToFly_IS_F\\ReadyToFly_IS\\UnitTests\\GameTests.cpp",
+          "line": 204
+        },
+        {
+          "name": "TurnSwitchingAfterShoot",
+          "file": "D:\\Facultate\\Anu3\\IS\\ReadyToFly_IS_F\\ReadyToFly_IS\\UnitTests\\GameTests.cpp",
+          "line": 226
+        },
+        {
+          "name": "GameOverWhenOpponentShipsSunk",
+          "file": "D:\\Facultate\\Anu3\\IS\\ReadyToFly_IS_F\\ReadyToFly_IS\\UnitTests\\GameTests.cpp",
+          "line": 238
+        },
+        {
+          "name": "ResetClearsAndResetsPlacement",
+          "file": "D:\\Facultate\\Anu3\\IS\\ReadyToFly_IS_F\\ReadyToFly_IS\\UnitTests\\GameTests.cpp",
+          "line": 251
+        }
+      ]
+    },
+    {
+      "name": "OrientationTests",
+      "tests": 1,
+      "testsuite": [
+        {
+          "name": "ValuesAreDistinct",
+          "file": "D:\\Facultate\\Anu3\\IS\\ReadyToFly_IS_F\\ReadyToFly_IS\\UnitTests\\OrientationTests.cpp",
+          "line": 5
+        }
+      ]
+    },
+    {
+      "name": "PlayerTests",
+      "tests": 3,
+      "testsuite": [
+        {
+          "name": "PlaceShipThroughPlayer",
+          "file": "D:\\Facultate\\Anu3\\IS\\ReadyToFly_IS_F\\ReadyToFly_IS\\UnitTests\\PlayerTests.cpp",
+          "line": 11
+        },
+        {
+          "name": "ReceiveShotDelegatesToBoard",
+          "file": "D:\\Facultate\\Anu3\\IS\\ReadyToFly_IS_F\\ReadyToFly_IS\\UnitTests\\PlayerTests.cpp",
+          "line": 21
+        },
+        {
+          "name": "ResetClearsBoard",
+          "file": "D:\\Facultate\\Anu3\\IS\\ReadyToFly_IS_F\\ReadyToFly_IS\\UnitTests\\PlayerTests.cpp",
+          "line": 35
+        }
+      ]
+    },
+    {
+      "name": "PlayerEdgeTests",
+      "tests": 2,
+      "testsuite": [
+        {
+          "name": "NullBoardAllShipsPlacedAndReset",
+          "file": "D:\\Facultate\\Anu3\\IS\\ReadyToFly_IS_F\\ReadyToFly_IS\\UnitTests\\PlayerTests.cpp",
+          "line": 48
+        },
+        {
+          "name": "AllShipsPlacedWithBoard",
+          "file": "D:\\Facultate\\Anu3\\IS\\ReadyToFly_IS_F\\ReadyToFly_IS\\UnitTests\\PlayerTests.cpp",
+          "line": 60
+        }
+      ]
+    },
+    {
+      "name": "PositionTests",
+      "tests": 2,
+      "testsuite": [
+        {
+          "name": "DefaultConstructor",
+          "file": "D:\\Facultate\\Anu3\\IS\\ReadyToFly_IS_F\\ReadyToFly_IS\\UnitTests\\PositionTests.cpp",
+          "line": 5
+        },
+        {
+          "name": "ParamConstructor",
+          "file": "D:\\Facultate\\Anu3\\IS\\ReadyToFly_IS_F\\ReadyToFly_IS\\UnitTests\\PositionTests.cpp",
+          "line": 12
+        }
+      ]
+    },
+    {
+      "name": "ShipTests",
+      "tests": 4,
+      "testsuite": [
+        {
+          "name": "PartsCountAndHead",
+          "file": "D:\\Facultate\\Anu3\\IS\\ReadyToFly_IS_F\\ReadyToFly_IS\\UnitTests\\ShipTests.cpp",
+          "line": 8
+        },
+        {
+          "name": "ContainsAndHitNonHead",
+          "file": "D:\\Facultate\\Anu3\\IS\\ReadyToFly_IS_F\\ReadyToFly_IS\\UnitTests\\ShipTests.cpp",
+          "line": 18
+        },
+        {
+          "name": "HitHeadSinksAll",
+          "file": "D:\\Facultate\\Anu3\\IS\\ReadyToFly_IS_F\\ReadyToFly_IS\\UnitTests\\ShipTests.cpp",
+          "line": 35
+        },
+        {
+          "name": "RotationRelations",
+          "file": "D:\\Facultate\\Anu3\\IS\\ReadyToFly_IS_F\\ReadyToFly_IS\\UnitTests\\ShipTests.cpp",
+          "line": 47
+        }
+      ]
+    },
+    {
+      "name": "ShipPartTests",
+      "tests": 1,
+      "testsuite": [
+        {
+          "name": "HeadAndHitBehavior",
+          "file": "D:\\Facultate\\Anu3\\IS\\ReadyToFly_IS_F\\ReadyToFly_IS\\UnitTests\\ShipTests.cpp",
+          "line": 86
+        }
+      ]
+    }
+  ]
+}

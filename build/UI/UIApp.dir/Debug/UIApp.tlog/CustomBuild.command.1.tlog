@@ -1,0 +1,10 @@
+^D:\FACULTATE\ANU3\IS\READYTOFLY_IS_F\READYTOFLY_IS\UI\CMAKELISTS.TXT
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SD:/Facultate/Anu3/IS/ReadyToFly_IS_F/ReadyToFly_IS -BD:/Facultate/Anu3/IS/ReadyToFly_IS_F/build --check-stamp-file D:/Facultate/Anu3/IS/ReadyToFly_IS_F/build/UI/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

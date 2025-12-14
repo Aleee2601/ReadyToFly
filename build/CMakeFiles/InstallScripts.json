@@ -1,0 +1,12 @@
+{
+	"InstallScripts" : 
+	[
+		"D:/Facultate/Anu3/IS/ReadyToFly_IS_F/build/cmake_install.cmake",
+		"D:/Facultate/Anu3/IS/ReadyToFly_IS_F/build/UI/cmake_install.cmake",
+		"D:/Facultate/Anu3/IS/ReadyToFly_IS_F/build/UnitTests/cmake_install.cmake",
+		"D:/Facultate/Anu3/IS/ReadyToFly_IS_F/build/googletest_build/cmake_install.cmake",
+		"D:/Facultate/Anu3/IS/ReadyToFly_IS_F/build/googletest_build/googlemock/cmake_install.cmake",
+		"D:/Facultate/Anu3/IS/ReadyToFly_IS_F/build/googletest_build/googletest/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

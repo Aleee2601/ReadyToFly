@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="D:\Facultate\Anu3\IS\ReadyToFly_IS_F\build\CMakeFiles\b7a7d07f591f38a7d02e4f5e9aa202b8\RUN_TESTS_force.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{2F8427AB-E047-3F2C-B3AB-5BADA88FDC7B}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

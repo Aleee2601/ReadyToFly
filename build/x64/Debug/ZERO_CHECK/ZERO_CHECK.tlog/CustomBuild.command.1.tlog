@@ -1,0 +1,10 @@
+^D:\FACULTATE\ANU3\IS\READYTOFLY_IS_F\BUILD\CMAKEFILES\4688A2B88BAB684EAA38F23A8A57C2ED\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SD:/Facultate/Anu3/IS/ReadyToFly_IS_F/ReadyToFly_IS -BD:/Facultate/Anu3/IS/ReadyToFly_IS_F/build --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file D:/Facultate/Anu3/IS/ReadyToFly_IS_F/build/Logic.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

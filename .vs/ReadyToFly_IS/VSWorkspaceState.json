@@ -1,0 +1,8 @@
+{
+  "OutputFoldersPerTargetSystem": {
+    "Local Machine": [
+      "ReadyToFly_IS\\out\\build\\x64-Debug",
+      "ReadyToFly_IS\\out\\install\\x64-Debug"
+    ]
+  }
+}

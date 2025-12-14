@@ -1,0 +1,5 @@
+if(EXISTS "D:/Facultate/Anu3/IS/ReadyToFly_IS_F/build/UnitTests/UnitTests[1]_tests.cmake")
+  include("D:/Facultate/Anu3/IS/ReadyToFly_IS_F/build/UnitTests/UnitTests[1]_tests.cmake")
+else()
+  add_test(UnitTests_NOT_BUILT UnitTests_NOT_BUILT)
+endif()

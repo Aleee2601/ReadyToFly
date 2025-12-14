@@ -1,0 +1,53 @@
+{
+	"backtrace" : 0,
+	"backtraceGraph" : 
+	{
+		"commands" : [],
+		"files" : 
+		[
+			"extern/googletest/googletest/CMakeLists.txt"
+		],
+		"nodes" : 
+		[
+			{
+				"file" : 0
+			}
+		]
+	},
+	"codemodelVersion" : 
+	{
+		"major" : 2,
+		"minor" : 9
+	},
+	"dependencies" : 
+	[
+		{
+			"id" : "gtest_main::@ecd75f5766a6c6803a9c"
+		},
+		{
+			"id" : "gtest::@ecd75f5766a6c6803a9c"
+		},
+		{
+			"id" : "ZERO_CHECK::@6890427a1f51a3e7e1df"
+		}
+	],
+	"id" : "ALL_BUILD::@ecd75f5766a6c6803a9c",
+	"isGeneratorProvided" : true,
+	"name" : "ALL_BUILD",
+	"orderDependencies" : 
+	[
+		{
+			"id" : "gtest_main::@ecd75f5766a6c6803a9c"
+		},
+		{
+			"id" : "gtest::@ecd75f5766a6c6803a9c"
+		}
+	],
+	"paths" : 
+	{
+		"build" : "googletest_build/googletest",
+		"source" : "extern/googletest/googletest"
+	},
+	"sources" : [],
+	"type" : "UTILITY"
+}

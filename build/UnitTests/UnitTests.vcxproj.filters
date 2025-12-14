@@ -1,0 +1,45 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="D:\Facultate\Anu3\IS\ReadyToFly_IS_F\ReadyToFly_IS\UnitTests\BoardTests.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Facultate\Anu3\IS\ReadyToFly_IS_F\ReadyToFly_IS\UnitTests\CellTests.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Facultate\Anu3\IS\ReadyToFly_IS_F\ReadyToFly_IS\UnitTests\GameTests.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Facultate\Anu3\IS\ReadyToFly_IS_F\ReadyToFly_IS\UnitTests\OrientationTests.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Facultate\Anu3\IS\ReadyToFly_IS_F\ReadyToFly_IS\UnitTests\PlayerTests.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Facultate\Anu3\IS\ReadyToFly_IS_F\ReadyToFly_IS\UnitTests\PositionTests.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Facultate\Anu3\IS\ReadyToFly_IS_F\ReadyToFly_IS\UnitTests\ShipTests.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Facultate\Anu3\IS\ReadyToFly_IS_F\ReadyToFly_IS\UnitTests\pch.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="D:\Facultate\Anu3\IS\ReadyToFly_IS_F\ReadyToFly_IS\UnitTests\pch.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="D:\Facultate\Anu3\IS\ReadyToFly_IS_F\ReadyToFly_IS\UnitTests\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{C4D89352-322A-32CE-9E99-7CB6E2CCF14E}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{B9BE144C-B035-34B2-BEA0-5AD02640EEE2}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>
